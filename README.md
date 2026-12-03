@@ -24,7 +24,7 @@ pip install invoke
 
 ## الكلمات اللي بتضيفها
 
-**641 عنصراً عربياً** (الدوال: 623، الثوابت: 18).
+**639 عنصراً عربياً** (الدوال: 621، الثوابت: 18).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -147,7 +147,6 @@ pip install invoke
 | `انفوك_رونيرس_رونير_انتظار` | `invoke.runners.Runner.wait` | دالة |
 | `انفوك_رونيرس_رونير_بدء` | `invoke.runners.Runner.start` | دالة |
 | `انفوك_رونيرس_رونير_بدء_تيمير` | `invoke.runners.Runner.start_timer` | دالة |
-| `انفوك_رونيرس_رونير_جلب_بيد` | `invoke.runners.Runner.get_pid` | دالة |
 | `انفوك_رونيرس_رونير_جينيرات_نتيجة` | `invoke.runners.Runner.generate_result` | دالة |
 | `انفوك_رونيرس_رونير_جينيرات_ينف` | `invoke.runners.Runner.generate_env` | دالة |
 | `انفوك_رونيرس_رونير_ديكود` | `invoke.runners.Runner.decode` | دالة |
@@ -169,7 +168,6 @@ pip install invoke
 | `انفوك_رونيرس_لوكال_اقرأ_بروك_ستداوت` | `invoke.runners.Local.read_proc_stdout` | دالة |
 | `انفوك_رونيرس_لوكال_اقرأ_بروك_ستدير` | `invoke.runners.Local.read_proc_stderr` | دالة |
 | `انفوك_رونيرس_لوكال_بدء` | `invoke.runners.Local.start` | دالة |
-| `انفوك_رونيرس_لوكال_جلب_بيد` | `invoke.runners.Local.get_pid` | دالة |
 | `انفوك_رونيرس_لوكال_ريتورنكود` | `invoke.runners.Local.returncode` | دالة |
 | `انفوك_رونيرس_لوكال_شاولد_وس_بتي` | `invoke.runners.Local.should_use_pty` | دالة |
 | `انفوك_رونيرس_لوكال_كيل` | `invoke.runners.Local.kill` | دالة |
